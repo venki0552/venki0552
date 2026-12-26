@@ -17,7 +17,7 @@ I've spent the last 10 years building the software banks use to open accounts, s
 | **[PageSkim](https://github.com/venki0552/PageSkim)** | Converts web pages into compact `.llm.md` files, so LLMs and agents spend fewer tokens on page boilerplate. Nothing is stored. [Live](https://page-skim.vercel.app/) |
 | **[DevTools](https://github.com/venki0552/devtools)** | 21 browser-only developer utilities: formatters, a JWT decoder, hash generator, regex tester, cron builder and SQL join visualizer. No signup, no tracking. [Live](https://devtls.vercel.app/) |
 | **[ambati.dev](https://github.com/venki0552/ambati-dev)** | My site's source. React 19, TypeScript, Tailwind v4, Motion and React Flow; each demo is a pure, tested state machine. [Live](https://ambati.dev) |
-| **Memory Palace** | A second brain: cited answers over saved web pages, PDFs, Word files and notes, a 7-step agentic RAG pipeline, and a Chrome extension that saves any page in one click. [Part 1](https://medium.com/@venkatareddya91/i-built-a-rag-powered-second-brain-and-accidentally-created-my-personal-research-assistant-51448fcd5d94) · [Part 2](https://medium.com/@venkatareddya91/memory-palace-part-2-i-built-a-chrome-extension-and-made-my-second-brain-portable-f466ecadcd03) |
+| **Brain** · My second brain | A private knowledge base that Claude reads and writes from my desktop, the web and my phone, through 14 MCP tools. Plain Markdown notes, with keyword and vector search plus reranking on my own Mac, a reading website and an iPhone app. Adapted from the open-source claude-obsidian project. |
 
 ### Writing
 
